@@ -1,0 +1,63 @@
+:root{
+    --1light: #f3f0e8;
+    --2light: #e6e4e0;
+    --3light: #b9b99d;
+    --4light: #e0cfc3;
+    --5light: #dfcaba;
+    --textcolor: #dc7474;
+    --1dark: #2f2f2f;
+    --2dark: #5e5e5e;
+    --3dark: #858480;
+    --4dark: #606c5a;
+    --5dark: #6b4b4b;
+    --parallax1:url("https://i.pinimg.com/736x/11/a6/41/11a641d72620007e9efd9881d0fc7167.jpg"); 
+    --parallax2:url("https://i.pinimg.com/736x/d4/51/25/d45125fe3d1d5ba40f84ef4290ca2423.jpg");
+}
+
+[data-theme="light"]{
+    --background: var(--4light);
+    --cardbackground: var(--2light);
+    --text: var(--3light);
+    --highlight: var(--5light);
+    --highlight2: var(--1light);
+    --textcolor: var(--textcolor);
+    --image1:var(--parallax1);
+}
+
+[data-theme="dark"]{
+    --background: var(--1dark);
+    --cardbackground: var(--2dark);
+    --text: var(--3dark);
+    --highlight: var(--4dark);
+    --highlight2: var(--5dark);
+    --textcolor: var(--textcolor);
+    --image2:var(--parallax2);
+}
+
+body[data-size="grande"] {
+     font-size: 42px;
+}
+   
+body[data-size="pequeno"] {
+     font-size: 24px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.4s ease;
+
+}
+
+body{
+    background-color: var(--background);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.8s ease;
+    font-size: var(--textsize);
+    color: var(--4dark);
+
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
+}
